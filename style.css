@@ -1,0 +1,93 @@
+:root {
+  --main-color: #0D0D0D; 
+}
+
+body {
+  background-color: var(--main-color);
+  color: #fff;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+  overflow-x: hidden;
+}
+
+/* Sidebar Styling */
+.side-menu {
+  position: fixed;
+  top: 0;
+  left: -250px; /* Hidden width */
+  width: 250px;
+  height: 100vh;
+  background-color: #000;
+  z-index: 9999;
+  display: flex;
+  transition: left 0.5s;
+}
+
+.nav-header {
+  position: absolute;
+  right: -60px;
+  top: 0;
+  bottom: 0;
+  width: 60px;
+  background-color: #fff;
+  color: #000;
+  z-index: 9998;
+}
+
+.open-close-icon {
+  cursor: pointer;
+}
+
+.links li {
+  padding: 10px 0;
+  cursor: pointer;
+  font-size: 1.2rem;
+  transition: top 0.5s;
+  position: relative;
+  top: 300px; 
+}
+
+/* Hover Effect for Meal Cards*/
+.meal-layer {
+  width: 100%;
+  height: 100%;
+  background-color: rgba(255, 255, 255, 0.7);
+  position: absolute;
+  top: 100%;
+  left: 0;
+  transition: top 0.5s;
+  color: black;
+  display: flex;
+  align-items: center;
+  padding: 0 20px;
+  border-radius: 5px;
+}
+
+.meal-card {
+  position: relative;
+  overflow: hidden;
+  cursor: pointer;
+  border-radius: 5px;
+}
+
+.meal-card:hover .meal-layer {
+  top: 0;
+}
+
+.meal-card img {
+  width: 100%;
+  border-radius: 5px;
+}
+
+/* Form Styles */
+.form-control {
+    border-radius: 0;
+    box-shadow: none !important;
+}
+.form-control:focus {
+    background-color: transparent !important;
+    color: #fff !important; 
+}
+
+::placeholder {
+    color: #888 !important;
+}

@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Yummy</title>
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css"
+    />
+    <link
+      rel="stylesheet"
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css"
+    />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="shortcut icon" href="logo.png" type="image/x-icon" />
+  </head>
+  <body>
+    <aside id="sideMenu" class="side-menu">
+      <div class="d-flex flex-column justify-content-between h-100 py-4 px-3">
+        <ul class="links list-unstyled">
+          <li data-target="search">Search</li>
+          <li data-target="categories">Categories</li>
+          <li data-target="area">Area</li>
+          <li data-target="ingredients">Ingredients</li>
+          <li data-target="contact">Contact Us</li>
+        </ul>
+        <div class="nav-footer">
+          <div class="icons">
+            <i class="fa-brands fa-facebook"></i>
+            <i class="fa-brands fa-twitter"></i>
+            <i class="fa-solid fa-globe"></i>
+          </div>
+          <p class="copyright">Copyright Â© 2024 All Rights Reserved.</p>
+        </div>
+      </div>
+
+      <div
+        class="nav-header d-flex flex-column justify-content-between py-4 text-center"
+      >
+        <img src="logo.png" class="logo" alt="" style="width: 40px" />
+        <i id="menuToggle" class="fa-solid fa-bars open-close-icon fa-2x"></i>
+        <div class="icons-group">
+          <i class="fa-solid fa-globe d-block mb-2"></i>
+          <i class="fa-solid fa-share-nodes"></i>
+        </div>
+      </div>
+    </aside>
+
+    <main class="container py-5" id="mainContent">
+      <section
+        id="searchContainer"
+        class="mb-4"
+        style="display: none"
+      ></section>
+
+      <div class="row g-4" id="rowData"></div>
+
+      <div class="row g-4 d-none" id="detailsData"></div>
+    </main>
+
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
